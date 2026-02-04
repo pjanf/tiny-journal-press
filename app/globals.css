@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  --background: #FFFBF2;
+  --ink: #2C3645;
+  --ink-muted: rgba(44, 54, 69, 0.65);
+  --border: rgba(44, 54, 69, 0.12);
+  --border-hover: rgba(44, 54, 69, 0.18);
+  --accent: #D08B6A;
+  --accent-hover: #B86F52;
+  --accent-secondary: #2F4A73;
+  --tile-bg: #FFF8EE;
+}
+
+body {
+  color: var(--ink);
+  background: var(--background);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

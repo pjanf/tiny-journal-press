@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep:*)",
+      "Bash(npm run build:*)",
+      "Bash(timeout 10 npm run dev:*)",
+      "Bash(npm run lint:*)",
+      "Bash(for i in 1 2 3 4 5)",
+      "Bash(do printf \".\")",
+      "Bash(done)",
+      "Bash(curl:*)"
+    ]
+  }
+}
